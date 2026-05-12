@@ -1,9 +1,5 @@
 # steam-go Toolkit Feature Quick Reference
 
-[Chinese version 中文版本]()
-
-
-
 > A GitHub Wiki friendly reference for the toolkit layer of `steam-go`.  
 > This page only covers generic SDK utilities and addons. It intentionally avoids detailed `client.API.*` business API coverage.
 

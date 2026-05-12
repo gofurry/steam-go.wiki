@@ -1,1 +1,4 @@
-Welcome to the steam-go wiki!
+
+---
+[中文版本]()
+---

@@ -1,6 +1,5 @@
 # steam-go Toolkit Feature Quick Reference
 
-> A GitHub Wiki friendly reference for the toolkit layer of `steam-go`.  
 > This page only covers generic SDK utilities and addons. It intentionally avoids detailed `client.API.*` business API coverage.
 
 ## Purpose
@@ -26,24 +25,58 @@ steam-go = Steam Web API Client + Network Policy Toolkit + Steam Addons
 
 ## Table of Contents
 
-- [1. Client Configuration](#1-client-configuration)
-- [2. Credential Management](#2-credential-management)
-- [3. Retry, Backoff, and Rate Limiting](#3-retry-backoff-and-rate-limiting)
-- [4. Response Body Size Limit](#4-response-body-size-limit)
-- [5. Custom HTTP Capabilities](#5-custom-http-capabilities)
-- [6. Proxy System](#6-proxy-system)
-- [7. Traffic Policy](#7-traffic-policy)
-- [8. Store Page Header Profiles](#8-store-page-header-profiles)
-- [9. Referer Policies](#9-referer-policies)
-- [10. Short Cache and Conditional Requests](#10-short-cache-and-conditional-requests)
-- [11. Block Detection](#11-block-detection)
-- [12. Host / Session Controls](#12-host--session-controls)
-- [13. TransportHook Extension Point](#13-transporthook-extension-point)
-- [14. OpenID Addon](#14-openid-addon)
-- [15. A2S Addon](#15-a2s-addon)
-- [16. Error Model](#16-error-model)
-- [17. URL Redaction](#17-url-redaction)
-- [18. Feature Summary Table](#18-feature-summary-table)
+- [steam-go Toolkit Feature Quick Reference](#steam-go-toolkit-feature-quick-reference)
+  - [Purpose](#purpose)
+  - [Table of Contents](#table-of-contents)
+  - [1. Client Configuration](#1-client-configuration)
+  - [2. Credential Management](#2-credential-management)
+    - [2.1 Static API Key](#21-static-api-key)
+    - [2.2 Static Access Token](#22-static-access-token)
+    - [2.3 Rotating API Keys](#23-rotating-api-keys)
+    - [2.4 Health-Checked API Keys](#24-health-checked-api-keys)
+    - [2.5 Custom Credential Providers](#25-custom-credential-providers)
+  - [3. Retry, Backoff, and Rate Limiting](#3-retry-backoff-and-rate-limiting)
+    - [3.1 Simple Retry](#31-simple-retry)
+    - [3.2 Custom Backoff](#32-custom-backoff)
+    - [3.3 Simple RPS Limit](#33-simple-rps-limit)
+    - [3.4 Token Bucket Rate Limiter](#34-token-bucket-rate-limiter)
+  - [4. Response Body Size Limit](#4-response-body-size-limit)
+  - [5. Custom HTTP Capabilities](#5-custom-http-capabilities)
+    - [5.1 Custom BaseURL](#51-custom-baseurl)
+    - [5.2 Inject a Custom HTTP Client](#52-inject-a-custom-http-client)
+    - [5.3 CookieJar](#53-cookiejar)
+  - [6. Proxy System](#6-proxy-system)
+    - [6.1 Static Proxy](#61-static-proxy)
+    - [6.2 Round-Robin Proxy](#62-round-robin-proxy)
+    - [6.3 Health-Checked Proxy Pool](#63-health-checked-proxy-pool)
+    - [6.4 Sticky Proxy](#64-sticky-proxy)
+    - [6.5 Routing Proxy](#65-routing-proxy)
+    - [6.6 Standalone Proxy-Aware HTTP Client](#66-standalone-proxy-aware-http-client)
+  - [7. Traffic Policy](#7-traffic-policy)
+    - [7.1 Per-Class Rate Limiting](#71-per-class-rate-limiting)
+    - [7.2 Explicit Traffic Class Context](#72-explicit-traffic-class-context)
+    - [7.3 What TrafficPolicy Can Override](#73-what-trafficpolicy-can-override)
+  - [8. Store Page Header Profiles](#8-store-page-header-profiles)
+    - [8.1 zh-CN Browser-Like Profile](#81-zh-cn-browser-like-profile)
+    - [8.2 en-US Browser-Like Profile](#82-en-us-browser-like-profile)
+  - [9. Referer Policies](#9-referer-policies)
+    - [9.1 Static Referer](#91-static-referer)
+    - [9.2 Routing Referer](#92-routing-referer)
+    - [9.3 Context-Driven Referer](#93-context-driven-referer)
+  - [10. Short Cache and Conditional Requests](#10-short-cache-and-conditional-requests)
+  - [11. Block Detection](#11-block-detection)
+  - [12. Host / Session Controls](#12-host--session-controls)
+    - [12.1 Host-Level Control](#121-host-level-control)
+    - [12.2 Session-Level Control](#122-session-level-control)
+  - [13. TransportHook Extension Point](#13-transporthook-extension-point)
+  - [14. OpenID Addon](#14-openid-addon)
+  - [15. A2S Addon](#15-a2s-addon)
+    - [Query Server Info](#query-server-info)
+    - [Query Players](#query-players)
+    - [Query Rules](#query-rules)
+  - [16. Error Model](#16-error-model)
+  - [17. URL Redaction](#17-url-redaction)
+  - [18. Feature Summary Table](#18-feature-summary-table)
 
 ---
 
@@ -921,19 +954,3 @@ Remove sensitive query parameters before writing URLs to logs, traces, or error 
 | `APIError` | Unified error model | Error classification |
 | `RedactSensitiveURL` | URL redaction | Log safety |
 
----
-
-## Recommended Reading Order
-
-If you forget the toolkit again, read it in this order:
-
-```text
-1. NewClient / Options
-2. Retry / RateLimit / MaxResponseBody
-3. APIKey / AccessToken / HealthChecked Keys
-4. ProxySelector family
-5. TrafficPolicy
-6. HeaderProfile / Referer / Cache / BlockDetection
-7. OpenID / A2S Addons
-8. APIError / RedactSensitiveURL
-```

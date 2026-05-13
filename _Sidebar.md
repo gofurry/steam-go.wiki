@@ -6,8 +6,6 @@
 - [Quick Reference](https://github.com/GoFurry/steam-go/wiki/Quick-Reference)
 - [速查手册](https://github.com/GoFurry/steam-go/wiki/%E9%80%9F%E6%9F%A5%E6%89%8B%E5%86%8C)
 
----
-
 ### SDK Toolkit
 
 - [Credential Model](https://github.com/GoFurry/steam-go/wiki/Credential-Model)
@@ -29,8 +27,6 @@
 - [Why Safe Defaults](https://github.com/GoFurry/steam-go/wiki/Why-Safe-Defaults)
 - [Why Traffic Classes](https://github.com/GoFurry/steam-go/wiki/Why-Traffic-Classes)
 - [Why ProxySelector](https://github.com/GoFurry/steam-go/wiki/Why-ProxySelector)
-
----
 
 ## 中文文档
 

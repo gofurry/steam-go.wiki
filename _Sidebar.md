@@ -4,7 +4,6 @@
 
 - [Home](https://github.com/GoFurry/steam-go/wiki)
 - [Quick Reference](https://github.com/GoFurry/steam-go/wiki/Quick-Reference)
-- [速查手册](https://github.com/GoFurry/steam-go/wiki/%E9%80%9F%E6%9F%A5%E6%89%8B%E5%86%8C)
 
 ### SDK Toolkit
 
@@ -36,7 +35,6 @@
 
 - [首页](https://github.com/GoFurry/steam-go/wiki/%E9%A6%96%E9%A1%B5)
 - [速查手册](https://github.com/GoFurry/steam-go/wiki/%E9%80%9F%E6%9F%A5%E6%89%8B%E5%86%8C)
-- [Quick Reference](https://github.com/GoFurry/steam-go/wiki/Quick-Reference)
 
 ### SDK 工具包
 

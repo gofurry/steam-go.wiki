@@ -22,6 +22,7 @@
 - [A2S Notes](https://github.com/GoFurry/steam-go/wiki/A2S-Notes)
 - [Steam Keys and Access Tokens](https://github.com/GoFurry/steam-go/wiki/Steam-Keys-and-Access-Tokens)
 - [Steam Static Assets](https://github.com/gofurry/steam-go/wiki/Steam-Static-Assets)
+- [Steam VDF and addons/vdf](https://github.com/gofurry/steam-go/wiki/Steam-VDF-and-addons-vdf)
 
 ### Design Notes
 
@@ -53,6 +54,7 @@
 - [A2S 说明](https://github.com/GoFurry/steam-go/wiki/A2S-%E8%AF%B4%E6%98%8E)
 - [Steam Key 与 Access Token](https://github.com/GoFurry/steam-go/wiki/Steam-Key-%E4%B8%8E-Access-Token)
 - [Steam 静态资源](https://github.com/gofurry/steam-go/wiki/Steam-%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90)
+- [Steam VDF 与 addons/vdf](https://github.com/gofurry/steam-go/wiki/Steam-VDF-%E4%B8%8E-addons-vdf)
 
 ### 设计说明
 

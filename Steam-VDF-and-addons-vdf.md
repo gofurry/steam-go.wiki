@@ -209,8 +209,6 @@ Recommended boundary:
 - Do not commit real user paths, SteamIDs, tokens, or local Steam configuration into test data.
 - Keep strong local Steam business models in application code unless a separate addon is intentionally designed.
 
-## Related Wiki Pages
+## References
 
-- [Steam Static Assets](https://github.com/gofurry/steam-go/wiki/Steam-Static-Assets)
-- [Public Store Page Access Notes](https://github.com/gofurry/steam-go/wiki/Public-Store-Page-Access-Notes)
-- [A2S Notes](https://github.com/gofurry/steam-go/wiki/A2S-Notes)
+- [Valve Developer Community: KeyValues](https://developer.valvesoftware.com/wiki/KeyValues)

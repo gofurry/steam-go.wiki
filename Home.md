@@ -25,6 +25,7 @@ This Wiki focuses on helping developers quickly understand how the SDK is organi
 
 ## Steam Notes
 
+- [SteamID Model](https://github.com/gofurry/steam-go/wiki/SteamID-Model)
 - [Steam Web API Notes](https://github.com/gofurry/steam-go/wiki/Steam-Web-API-Notes)
 - [Public Store Page Access Notes](https://github.com/gofurry/steam-go/wiki/Public-Store-Page-Access-Notes)
 - [Partner API Notes](https://github.com/gofurry/steam-go/wiki/Partner-API-Notes)

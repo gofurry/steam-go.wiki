@@ -40,6 +40,7 @@
 
 ### SDK 工具包
 
+- [SteamID 模型](https://github.com/gofurry/steam-go/wiki/SteamID-%E6%A8%A1%E5%9E%8B)
 - [凭证模型](https://github.com/GoFurry/steam-go/wiki/%E5%87%AD%E8%AF%81%E6%A8%A1%E5%9E%8B)
 - [限流策略](https://github.com/GoFurry/steam-go/wiki/%E9%99%90%E6%B5%81%E7%AD%96%E7%95%A5)
 - [代理与网络策略](https://github.com/GoFurry/steam-go/wiki/%E4%BB%A3%E7%90%86%E4%B8%8E%E7%BD%91%E7%BB%9C%E7%AD%96%E7%95%A5)
